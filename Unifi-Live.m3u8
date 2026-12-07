@@ -1,5 +1,5 @@
-Apps Android (iptv-room,tivimate)
-Apps ios-iphone (iptv-room,nanotv)
+Apps~Android_(iptv-room,tivimate)
+Apps~ios-iphone_(iptv-room,nanotv)
 #EXTM3U
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=dash
